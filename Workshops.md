@@ -28,3 +28,6 @@ This topic covers a lot of areas and information.  One discussion point was crea
 * Davis (METRO) reached out to a  colleague regarding survey about what workshops people want to do.
 
 # METRO Workshop Series
+
+# Completed Workshops
+* [Introduction to Islandora - Queens College](https://docs.google.com/presentation/d/1nkcekTdulvAVlK6Vc5KD3V9zQCv3ALD7pNJruRgYT_Y/edit)
