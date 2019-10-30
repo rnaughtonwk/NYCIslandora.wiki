@@ -2,9 +2,9 @@
 * TWIG
   * Could use this meeting to test doing a twig workshop.
   * Every programming language has a method so could potentially provide and view into creating usable templates.
-* OpenRefine (basic and advanced)
+* **OpenRefine (basic and advanced) (In Progress)**
   * METRO has offered OpenRefine workshops in the past.  If done by METRO, it will need to be free. Becoming a METRO Meetup may be an option.  Instructors need to be compensated.
-  * Karen could teach it.
+  * Karen could teach it.  Karen is looking into this.
 * MODS - can learn about MODS else where.  Lots of others can talk about it outside this group.  
 * XML Forms possible - Diego has a workshop that we could use.
 * Archipelago
@@ -23,11 +23,14 @@ This topic covers a lot of areas and information.  One discussion point was crea
   * Tools - OpenRefine; Excel; CSV; parsing json; getting data from other systems; data formats and character;
   * Editing data once in Islandora.
   * Other systems: ContentDM; Omeka
-* SOLR - facets
+
+* **SOLR - facets (In Progress)** - Karen and Robin currently looking into getting a workshop setup.
+ 
 * Digital Preservation workshop
 * Davis (METRO) reached out to a  colleague regarding survey about what workshops people want to do.
 
 # METRO Workshop Series
+
 
 # Completed Workshops
 * [Introduction to Islandora - Queens College](https://docs.google.com/presentation/d/1nkcekTdulvAVlK6Vc5KD3V9zQCv3ALD7pNJruRgYT_Y/edit)
